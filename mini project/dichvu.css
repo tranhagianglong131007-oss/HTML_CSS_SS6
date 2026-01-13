@@ -1,0 +1,47 @@
+body {
+    background-color: #f0f9ff;
+}
+
+header {
+    text-align: center;
+}
+
+.title {
+    background-color: #ccfbf1;
+    color: #0f766e;
+}
+
+.nav {
+    background-color: #e0f2fe;
+}
+
+.nav1 {
+    text-decoration: dashed;
+    font-weight: 1000;
+}
+
+.nav1:hover {
+    text-decoration: dashed;
+    background-color: #0284c7;
+    color: white;
+    font-weight: 1000;
+}
+
+.headerTable {
+    background-color: #bae6fd;
+    color: #075985;
+}
+
+.tbodyTable:hover {
+    background-color: #e0f2fe;
+}
+
+table {
+    width: 100%;
+}
+
+footer {
+    background-color: #0f766e;
+    color: white;
+    text-align: center;
+}
